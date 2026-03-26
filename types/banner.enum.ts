@@ -1,0 +1,6 @@
+export enum BannerTypeEnum {
+  HOME = 'HOME',
+  FOOD = 'FOOD',
+  ANOTHER_SHOP = 'ANOTHER_SHOP',
+  TRANSPORTATION = 'TRANSPORTATION',
+}
